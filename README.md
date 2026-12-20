@@ -7,9 +7,7 @@
   
   💻 &nbsp; Student of Information Technology;
   
-  👀 &nbsp; Experience in Data Science, Bioinformatics, Artificial Intelligence and Quantitative Ecology;
-  
-  📚 &nbsp; Focusing on Full Stack Development;
+  👀 &nbsp; Studying Data Science, Artificial Intelligence, Statistics and Bioinformatics;
 </div>
 </div>
 <br>
@@ -19,8 +17,6 @@
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,java,python,cpp&perline=7"/>
-<br>
-<img src="https://skillicons.dev/icons?i=react,nodejs,spring&perline=5"/>
 <br>
 <img src="https://skillicons.dev/icons?i=vscode,git,github&perline=5"/>
 </div>
